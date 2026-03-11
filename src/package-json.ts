@@ -1,6 +1,6 @@
-import { JSONObject } from "types-json";
-import { LiteralUnion } from "./utils";
-import {
+import type { JSONObject } from "types-json";
+import type { LiteralUnion } from "./utils.js";
+import type {
   BugsLocation,
   LicenseID,
   Licenses,
@@ -15,13 +15,13 @@ import {
   OS,
   CPU,
   Funding
-} from "./fields";
-import {
+} from "./fields/index.js";
+import type {
   YarnConfiguration,
   TypeScriptConfiguration,
   JSPMConfiguration,
   ESLintConfiguration
-} from "./configuration";
+} from "./configuration/index.js";
 
 export type NonStandardEntryPoints = {
   /**
@@ -195,5 +195,4 @@ NonStandardEntryPoints &
 TypeScriptConfiguration &
 ESLintConfiguration &
 YarnConfiguration &
-JSPMConfiguration &
-JSONObject;
+JSPMConfiguration;

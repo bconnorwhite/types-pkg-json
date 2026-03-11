@@ -9,13 +9,7 @@
   <a href='https://coveralls.io/github/bconnorwhite/types-pkg-json?branch=master'>
     <img alt="Coverage Status" src="https://img.shields.io/coveralls/github/bconnorwhite/types-pkg-json.svg?branch=master">
   </a>
-  <a href="https://github.com/bconnorwhite/types-pkg-json">
-    <img alt="GitHub Stars" src="https://img.shields.io/github/stars/bconnorwhite/types-pkg-json?label=Stars%20Appreciated%21&style=social">
-  </a>
-  <a href="https://twitter.com/bconnorwhite">
-    <img alt="Twitter Follow" src="https://img.shields.io/twitter/follow/bconnorwhite.svg?label=%40bconnorwhite&style=social">
-  </a>
-</div>
+    </div>
 
 <br />
 
@@ -25,13 +19,54 @@ Derived from [type-fest](https://www.npmjs.com/package/type-fest) with a focus o
 
 ## Installation
 
-```bash
+<details open>
+  <summary>
+    <a href="https://www.npmjs.com/package/types-pkg-json">
+      <img src="https://img.shields.io/badge/npm-CB3837?logo=npm&logoColor=white" alt="NPM" />
+    </a>
+  </summary>
+
+```sh
+npm install types-pkg-json
+```
+
+</details>
+
+<details>
+  <summary>
+    <a href="https://yarnpkg.com/package/types-pkg-json">
+      <img src="https://img.shields.io/badge/yarn-2C8EBB?logo=yarn&logoColor=white" alt="Yarn" />
+    </a>
+  </summary>
+
+```sh
 yarn add types-pkg-json
 ```
 
-```bash
-npm install types-pkg-json
+</details>
+
+<details>
+  <summary>
+    <img src="https://img.shields.io/badge/pnpm-F69220?logo=pnpm&logoColor=white" alt="PNPM" />
+  </summary>
+
+```sh
+pnpm add types-pkg-json
 ```
+
+</details>
+
+<details>
+  <summary>
+    <img src="https://img.shields.io/badge/bun-EE81C3?logo=bun&logoColor=white" alt="Bun" />
+  </summary>
+
+```sh
+bun add types-pkg-json
+```
+
+</details>
+
 
 ## API
 
@@ -94,18 +129,9 @@ function isJSONObject(object?: JSONValue): object is JSONObject;
 
 <br />
 
-<h2>Dev Dependencies<img align="right" alt="David" src="https://img.shields.io/david/dev/bconnorwhite/types-pkg-json.svg"></h2>
 
-- [@bconnorwhite/bob](https://www.npmjs.com/package/@bconnorwhite/bob): Bob is a toolkit for TypeScript projects
+<!--BEGIN FOOTER-->
+<h2 id="license">License <a href="https://opensource.org/licenses/MIT"><img align="right" alt="license" src="https://img.shields.io/npm/l/types-pkg-json.svg"></a></h2>
 
-<h2>License <img align="right" alt="license" src="https://img.shields.io/npm/l/types-pkg-json.svg"></h2>
-
-[MIT](https://opensource.org/licenses/MIT)
-
-<br />
-
-## Related Projects
-
-- [types-json](https://www.npmjs.com/package/types-json): Type checking for JSON objects
-- [types-tsconfig](https://www.npmjs.com/package/types-tsconfig): Type checking for tsconfig.json
-- [types-eslintrc](https://www.npmjs.com/package/types-eslintrc): Type checking for .eslintrc.json
+[MIT](https://opensource.org/licenses/MIT) - _MIT License_
+<!--END FOOTER-->

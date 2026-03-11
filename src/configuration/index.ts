@@ -1,7 +1,7 @@
-import { ESLintConfig } from "types-eslintrc";
-import { PackageJSON } from "../";
+import type { ESLintConfig } from "types-eslintrc";
+import type { PackageJSON } from "../index.js";
 
-export { YarnConfiguration, WorkspaceConfig, WorkspacePattern } from "./yarn";
+export type { YarnConfiguration, WorkspaceConfig, WorkspacePattern } from "./yarn.js";
 
 export type TypeScriptConfiguration = {
   /**

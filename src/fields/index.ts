@@ -1,4 +1,4 @@
-import { LiteralUnion } from "../utils";
+import type { LiteralUnion } from "../utils.js";
 
 export type BugsLocation = string | {
   /**
@@ -156,4 +156,4 @@ export type Funding = string | {
   url: string;
 };
 
-export { Scripts } from "./scripts";
+export type { Scripts } from "./scripts.js";

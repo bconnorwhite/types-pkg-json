@@ -3,16 +3,18 @@
   "version": "1.2.1",
   "description": "Type checking for package.json",
   "license": "MIT",
+  "private": false,
   "author": {
     "name": "Connor White",
-    "email": "connor.bcw@gmail.com",
-    "url": "https://connorwhite.org"
+    "email": "oss@bconnorwhite.com",
+    "url": "https://bconnorwhite.com"
   },
-  "homepage": "https://connorwhite.org/github/types-pkg-json",
+  "homepage": "https://github.bconnorwhite.com/types-pkg-json#readme",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/bconnorwhite/types-pkg-json.git"
   },
+  "bugs": "https://github.com/bconnorwhite/types-pkg-json/issues",
   "keywords": [
     "type",
     "types",
@@ -24,33 +26,56 @@
     "object",
     "file"
   ],
-  "files": [
-    "build"
-  ],
+  "type": "module",
   "main": "./build/index.js",
+  "exports": {
+    ".": "./build/index.js"
+  },
+  "types": "./build/index.d.ts",
+  "files": [
+    "build/**/!(tsconfig.tsbuildinfo)"
+  ],
+  "engines": {
+    "bun": "^1.3.0",
+    "node": "^24.0.0 || ^26.0.0"
+  },
   "scripts": {
-    "build": "bob build",
-    "commit": "bob commit",
-    "lint": "bob lint",
-    "release": "bob publish",
-    "test": "bob test"
+    "build": "tsc --project ./tsconfig.json",
+    "lint": "npm run lint:package && npm run lint:source",
+    "lint:package": "npmPkgJsonLint .",
+    "lint:source": "ESLINT_USE_FLAT_CONFIG=false eslint src test --ext .ts",
+    "prepack": "npm run build",
+    "release": "npm publish",
+    "test": "npm run test:node && npm run test:browser && npm run test:bun",
+    "test:browser": "vitest run --config ./vitest.config.mjs --project browser",
+    "test:bun": "bun test ./test/*.test.ts",
+    "test:node": "vitest run --config ./vitest.config.mjs --project node",
+    "typecheck": "npm run build && tsc --project ./test/tsconfig.json"
   },
   "dependencies": {
-    "types-eslintrc": "^1.0.3",
-    "types-json": "^1.2.2"
+    "types-eslintrc": "^3.0.0",
+    "types-json": "^5.0.0"
   },
   "devDependencies": {
-    "@bconnorwhite/bob": "^2.9.2"
+    "@bconnorwhite/eslint-config": "^1.0.0",
+    "@bconnorwhite/tsconfig": "^1.0.0",
+    "@types/node": "^24.3.0",
+    "@typescript-eslint/eslint-plugin": "^8.56.1",
+    "@typescript-eslint/parser": "^8.56.1",
+    "@vitest/browser": "^3.2.4",
+    "eslint": "^9.39.4",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-json": "^4.0.1",
+    "npm-package-json-lint": "^9.1.0",
+    "npm-package-json-lint-config-bconnorwhite": "^1.0.0",
+    "playwright": "^1.58.2",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
   },
   "eslintConfig": {
-    "extends": "eslint-config-bob"
-  },
-  "husky": {
-    "hooks": {
-      "commit-msg": "bob lint commit"
-    }
+    "extends": "@bconnorwhite/eslint-config"
   },
   "npmpackagejsonlint": {
-    "extends": "npm-package-json-lint-config-bob"
+    "extends": "npm-package-json-lint-config-bconnorwhite/oss"
   }
 }

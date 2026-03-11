@@ -1,17 +1,14 @@
 {
-  "extends": "@bconnorwhite/bob",
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "extends": "@bconnorwhite/tsconfig/node",
   "compilerOptions": {
+    "outDir": "build",
+    "rootDir": "src",
     "rootDirs": [
-      "source",
-      "types"
-    ],
-    "typeRoots": [
-      "node_modules/@types",
-      "types"
+      "src"
     ]
   },
   "include": [
-    "source",
-    "types"
+    "src/**/*.ts"
   ]
 }

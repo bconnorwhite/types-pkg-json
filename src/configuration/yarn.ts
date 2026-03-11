@@ -1,4 +1,4 @@
-import { Dependencies } from "../fields";
+import type { Dependencies } from "../fields/index.js";
 
 /**
  * An alternative configuration for Yarn workspaces.

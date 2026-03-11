@@ -1,5 +1,5 @@
-import { test, expect } from "@jest/globals";
-import { fileName, isJSONObject } from "../source";
+import { test, expect } from "vitest";
+import { fileName, isJSONObject } from "../src/index.js";
 
 test("import sanity check", () => {
   expect(fileName).toBe("package.json");
