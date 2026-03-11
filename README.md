@@ -6,10 +6,10 @@
   <a href="https://github.com/bconnorwhite/types-pkg-json">
     <img alt="TypeScript" src="https://img.shields.io/github/languages/top/bconnorwhite/types-pkg-json.svg">
   </a>
-  <a href='https://coveralls.io/github/bconnorwhite/types-pkg-json?branch=master'>
-    <img alt="Coverage Status" src="https://img.shields.io/coveralls/github/bconnorwhite/types-pkg-json.svg?branch=master">
+  <a href='https://coveralls.io/github/bconnorwhite/types-pkg-json?branch=main'>
+    <img alt="Coverage Status" src="https://img.shields.io/coveralls/github/bconnorwhite/types-pkg-json.svg?branch=main">
   </a>
-    </div>
+</div>
 
 <br />
 
